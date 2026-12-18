@@ -1,0 +1,27 @@
+# ---- Operating system files ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---- IDE and editor files ----
+.idea/
+*.iml
+.vscode/
+
+# ---- Secrets and local configuration (never commit these) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+application-local.properties
+application-local.yml
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Build output and dependencies (also ignored inside backend/ and frontend/) ----
+target/
+dist/
+node_modules/
